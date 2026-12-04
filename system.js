@@ -669,10 +669,14 @@ function addSkillRow(container) {
 
     let initial;
     if (select.value === 'dex-half') {
-      initial = has(statInputs.dex) ? floorDiv(readBigInt(dex) ?? 0n, 2) : '';
+      initial = has(statInputs.dex)
+        ? (floorDiv(readBigInt(dex) ?? 0n, 2) > 100n ? 100n : floorDiv(readBigInt(dex) ?? 0n, 2))
+        : '';
     }
     else if (select.value === 'edu') {
-      initial = has(statInputs.edu) ? (readBigInt(edu) ?? 0n) : '';
+      initial = has(statInputs.edu)
+        ? ((readBigInt(edu) ?? 0n) > 100n ? 100n : (readBigInt(edu) ?? 0n))
+        : '';
     }
     else if (select.value === 'options') {
       initial = BigInt(skillDetail.value || '0');
@@ -997,7 +1001,7 @@ document.getElementById("saveImage").addEventListener("click", async () => {
     useCORS: true,
     allowTaint: false,
 
-    height: 890,
+    height: 1110,
 
     scrollX: 0,
     scrollY: 0,
