@@ -674,9 +674,10 @@ function addSkillRow(container) {
         : '';
     }
     else if (select.value === 'edu') {
-      initial = has(statInputs.edu)
-        ? ((readBigInt(edu) ?? 0n) > 100n ? 100n : (readBigInt(edu) ?? 0n))
-        : '';
+      initial = has(statInputs.edu) ? (readBigInt(edu) ?? 0n) : '';
+    }
+    else if (select.value === 'else') {
+      initial = '';
     }
     else if (select.value === 'options') {
       initial = BigInt(skillDetail.value || '0');
