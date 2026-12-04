@@ -19,7 +19,7 @@ body {
     margin: 0;
     padding: 0;
     background-color: #1B1B1B;
-    height: 920px;
+    height: 1140px;
     width: 100vw;
     font-family: "M PLUS 1p", monospace;
 }
@@ -127,7 +127,7 @@ canvas {
     vertical-align: bottom;
 }
 
-.skill-row input[type="text"] {
+.skill-row input[type="text"] :not(.initial-value .occupation-points .interest-points .growth-points) {
     padding-top: 4px;
     padding-left: 4px;
 }
@@ -183,5 +183,5 @@ canvas {
 
 .skill-row .total-value {
     left: 550px;
-    width: 45px;
+    width: 55px;
 }
