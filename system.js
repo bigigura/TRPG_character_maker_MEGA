@@ -670,11 +670,10 @@ function addSkillRow(container) {
     let initial;
     if (select.value === 'dex-half') {
       initial = has(statInputs.dex)
-        ? (floorDiv(readBigInt(dex) ?? 0n, 2) > 100n ? 100n : floorDiv(readBigInt(dex) ?? 0n, 2))
-        : '';
+        ? (floorDiv(readBigInt(dex) ?? 0n, 2) > 100n ? 100n : floorDiv(readBigInt(dex) ?? 0n, 2)) : '';
     }
     else if (select.value === 'edu') {
-      initial = has(statInputs.edu) ? (readBigInt(edu) ?? 0n) : '';
+      initial = has(statInputs.edu) ? ((readBigInt(edu) ?? 0n)> 100n ? 100n : (readBigInt(edu) ?? 0n) : '';
     }
     else if (select.value === 'else') {
       initial = '';
