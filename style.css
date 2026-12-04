@@ -129,7 +129,7 @@ canvas {
 
 .skill-row input[type="text"] :not(.initial-value .occupation-points .interest-points .growth-points) {
     padding-top: 4px;
-    padding-left: 3px;
+    padding-left: 4px;
 }
 
 .skill-row span {
