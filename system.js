@@ -181,8 +181,8 @@ const objects = [
     angleX: 0,
     angleY: 0,
     imageVisible: true,
-    imageX: 1060,
-    imageY: 200
+    imageX: 1050,
+    imageY: 220
   },
   {
     shape: "hexagon",
@@ -403,8 +403,8 @@ function draw() {
         ctx.clip();
 
         const imageScale = Math.max(
-          750 / image.naturalWidth,
-          750 / image.naturalHeight
+          450 / image.naturalWidth,
+          450 / image.naturalHeight
         );
 
         const imageWidth = image.naturalWidth * imageScale;
